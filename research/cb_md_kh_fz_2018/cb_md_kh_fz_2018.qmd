@@ -1,16 +1,34 @@
 ---
-title: "Opportunities to Participate (OtP) in Science: Examining Differences Longitudinally and Across Socioeconomically Diverse Schools."
-authors: [Christine Bae, M. L. DeBusk-Lane, Kathryn Hayes & Fa Zhang]
+title: "Opportunities to Participate (OtP) in Science: Examining Differences Longitudinally and Across Socioeconomically Diverse Schools"
+author:
+  - name:
+      given: "Christine"
+      family: "Bae"
+  - name:
+      given: "M. L."
+      family: "DeBusk-Lane"
+  - name:
+      given: "Kathryn"
+      family: "Hayes"
+  - name:
+      given: "Fa"
+      family: "Zhang"
 date: "2018-01-01"
 doi: "10.1007/s11165-018-9797-5"
-publishDate: "2018-01-01"
-summary: A unique look at the factor structure and measurement invariance across socio-economic groups of middle school students. 
+description: "A unique look at the factor structure and measurement invariance across socio-economic groups of middle school students."
 categories:
   - Motivation
   - SEM
   - Measurement Invariance
 image: /research/cb_md_kh_fz_2018/featured.png
 image-alt: "Table of model fit statistics for structural invariance tests across school socioeconomic groups."
+citation:
+  type: article-journal
+  container-title: "Research in Science Education"
+  volume: "51"
+  issue: "2"
+  page: "325-346"
+  pdf-url: "https://www.mldebusklane.com/research/cb_md_kh_fz_2018/cb_md_kh_fz_2018.pdf"
 ---
 
 ::: {.column-page-inset .text-center}

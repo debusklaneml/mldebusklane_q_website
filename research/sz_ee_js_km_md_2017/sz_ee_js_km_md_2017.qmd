@@ -1,14 +1,35 @@
 ---
 title: "Student Experiences With Writing: Taking the Temperature of the Classroom"
-authors: [Sharon Zumbrunn, Eric Ekholm, J.K. Stringer, Kimberly McKnight & M. L. DeBusk-Lane]
+author:
+  - name:
+      given: "Sharon"
+      family: "Zumbrunn"
+  - name:
+      given: "Eric"
+      family: "Ekholm"
+  - name:
+      given: "J. K."
+      family: "Stringer"
+  - name:
+      given: "Kimberly"
+      family: "McKnight"
+  - name:
+      given: "M. L."
+      family: "DeBusk-Lane"
 date: "2017-01-01"
 doi: "10.1002/trtr.1574"
-publishDate: "2017-01-01"
-summary: A look at students' writing attitudes through drawings.
+description: "A look at students' writing attitudes through drawings."
 categories:
   - Motivation
 image: /research/sz_ee_js_km_md_2017/featured.png
 image-alt: "A student's drawing: a student slumped at a desk labeled 'No writing', and writing thrown in a trash can labeled 'That's better'."
+citation:
+  type: article-journal
+  container-title: "The Reading Teacher"
+  volume: "70"
+  issue: "6"
+  page: "667-677"
+  pdf-url: "https://www.mldebusklane.com/research/sz_ee_js_km_md_2017/sz_ee_js_km_md_2017.pdf"
 ---
 ::: {.column-page-inset .text-center}
 ```{=html}

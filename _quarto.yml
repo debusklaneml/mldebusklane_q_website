@@ -4,6 +4,10 @@ project:
 website:
   title: "M. L. DeBusk-Lane, Ph.D."
   site-url: https://www.mldebusklane.com
+  description: "M. L. DeBusk-Lane, Ph.D.: applied AI research, statistics and educational psychology."
+  open-graph: true
+  twitter-card:
+    creator: "@mldebusklane"
   search: false
   navbar:
     right:

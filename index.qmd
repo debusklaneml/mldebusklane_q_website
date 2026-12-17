@@ -1,5 +1,6 @@
 ---
 toc: false
+description: "Personal site of M. L. DeBusk-Lane, Ph.D., Principal Applied AI Research Scientist at Gallup: research, writing and CV."
 ---
 
 <div style="text-align: center; max-width: 800px; margin: 0 auto;">

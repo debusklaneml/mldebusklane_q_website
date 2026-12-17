@@ -1,15 +1,30 @@
 ---
 title: "Profiles of middle school science teachers: Accounting for cognitive and motivational characteristics"
-authors: [Christine Bae, Kathryn Hayes & M. L. DeBusk-Lane]
+author:
+  - name:
+      given: "Christine"
+      family: "Bae"
+  - name:
+      given: "Kathryn"
+      family: "Hayes"
+  - name:
+      given: "M. L."
+      family: "DeBusk-Lane"
 date: "2019-01-01"
 doi: "10.1002/tea.21617"
-publishDate: "2019-01-01"
-summary: A person-centered approach to examining MS science teachers' motivation.
+description: "A person-centered approach to examining MS science teachers' motivation."
 categories:
   - Motivation
   - LPA
 image: /research/cb_kh_md_2019/featured.png
 image-alt: "Bar chart of standardized means for pedagogical content knowledge, mastery, performance, self-efficacy and reform values across five science teacher profiles."
+citation:
+  type: article-journal
+  container-title: "Journal of Research in Science Teaching"
+  volume: "57"
+  issue: "6"
+  page: "911-942"
+  pdf-url: "https://www.mldebusklane.com/research/cb_kh_md_2019/cb_kh_md_2019.pdf"
 ---
 
 ::: {.column-page-inset .text-center}

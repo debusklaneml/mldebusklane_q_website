@@ -1,0 +1,8 @@
+# Options for every research page.
+
+# Emit Google Scholar <meta name="citation_*"> tags from each page's
+# author, date, doi and citation fields.
+google-scholar: true
+
+# Lets terminal-quarto-bridge.css show the title block here (posts hide it).
+body-classes: research-page

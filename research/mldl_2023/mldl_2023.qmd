@@ -1,16 +1,39 @@
 ---
 title: "Variable- and person-centered approaches to examining construct-relevant multidimensionality in writing self-efficacy"
-authors: [M. L. DeBusk-Lane, Sharon Zumbrunn, Christine L. Bae, Michael Broda, Roger Bruning, Ashlee Sjogren]
+author:
+  - name:
+      given: "M. L."
+      family: "DeBusk-Lane"
+  - name:
+      given: "Sharon"
+      family: "Zumbrunn"
+  - name:
+      given: "Christine L."
+      family: "Bae"
+  - name:
+      given: "Michael"
+      family: "Broda"
+  - name:
+      given: "Roger"
+      family: "Bruning"
+  - name:
+      given: "Ashlee"
+      family: "Sjogren"
 date: "2023-02-20"
 doi: "10.3389/fpsyg.2023.1091894"
-publishDate: "2023-02-20"
-summary: Multidimensionality of Writing Self-Efficacy.
+description: "Multidimensionality of Writing Self-Efficacy."
 categories:
   - Motivation
   - LPA
   - b-esem
 image: /research/mldl_2023/mldl_2023.png
 image-alt: "Diagrams of the six measurement models compared: CFA, ESEM, hierarchical CFA and ESEM, and bifactor CFA and ESEM."
+citation:
+  type: article-journal
+  container-title: "Frontiers in Psychology"
+  volume: "14"
+  number: "1091894"
+  pdf-url: "https://www.mldebusklane.com/research/mldl_2023/mldl_2023.pdf"
 ---
 ::: {.column-page-inset .text-center}
 ```{=html}

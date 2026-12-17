@@ -1,16 +1,40 @@
 ---
 title: "Toward a More Complete Understanding of Writing Enjoyment: A Mixed Methods Study of Elementary Students"
-authors: [Sharon Zumbrunn, Sarah Marrs, Michael Broda, Eric Ekholm, M. L. DeBusk-Lane & Lisa Jackson]
+author:
+  - name:
+      given: "Sharon"
+      family: "Zumbrunn"
+  - name:
+      given: "Sarah"
+      family: "Marrs"
+  - name:
+      given: "Michael"
+      family: "Broda"
+  - name:
+      given: "Eric"
+      family: "Ekholm"
+  - name:
+      given: "M. L."
+      family: "DeBusk-Lane"
+  - name:
+      given: "Lisa"
+      family: "Jackson"
 date: "2019-04-01"
 doi: "10.1177/2332858419850792"
-publishDate: "2019-04-01"
-summary: What elementary students enjoy about writing, and how that enjoyment links to self-regulation and grades.
+description: "What elementary students enjoy about writing, and how that enjoyment links to self-regulation and grades."
 categories:
   - Motivation
   - SEM
   - Mixed Methods
 image: /research/sz_sm_mb_ee_md_lj_2019/featured.png
 image-alt: "Path model: perceived teacher writing enjoyment predicts student writing enjoyment, which predicts writing grades and writing self-regulation."
+citation:
+  type: article-journal
+  container-title: "AERA Open"
+  volume: "5"
+  issue: "2"
+  number: "2332858419850792"
+  pdf-url: "https://www.mldebusklane.com/research/sz_sm_mb_ee_md_lj_2019/sz_sm_mb_ee_md_lj_2019.pdf"
 ---
 
 ::: {.column-page-inset .text-center}

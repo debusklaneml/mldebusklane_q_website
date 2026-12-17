@@ -1,15 +1,26 @@
 ---
 title: "Motivation belief profiles in science: Links to classroom goal structures and achievement"
-authors: [Christine Bae & M. L. DeBusk-Lane]
+author:
+  - name:
+      given: "Christine"
+      family: "Bae"
+  - name:
+      given: "M. L."
+      family: "DeBusk-Lane"
 date: "2018-08-04"
 doi: "10.1016/j.lindif.2018.08.003"
-publishDate: "2018-08-04T00:00:00Z"
-summary: A person-centered approach to examining motivation belief profiles among MS students.
+description: "A person-centered approach to examining motivation belief profiles among MS students."
 categories:
   - Motivation
   - LPA
 image: /research/cb_md_2018/featured.png
 image-alt: "Bar chart of mastery, performance-approach, performance-avoid and self-efficacy means for three grade 6 motivation belief profiles."
+citation:
+  type: article-journal
+  container-title: "Learning and Individual Differences"
+  volume: "67"
+  page: "91-104"
+  pdf-url: "https://www.mldebusklane.com/research/cb_md_2018/clb.mld.2018.pdf"
 ---
 
 ::: {.column-page-inset .text-center}

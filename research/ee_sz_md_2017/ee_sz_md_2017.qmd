@@ -1,14 +1,29 @@
 ---
 title: "Clarifying an Elusive Construct: a Systematic Review of Writing Attitudes"
-authors: [Eric Ekholm, Sharon Zumbrunn & M. L. DeBusk-Lane]
+author:
+  - name:
+      given: "Eric"
+      family: "Ekholm"
+  - name:
+      given: "Sharon"
+      family: "Zumbrunn"
+  - name:
+      given: "M. L."
+      family: "DeBusk-Lane"
 date: "2018-01-01"
 doi: "10.1007/s10648-017-9423-5"
-publishDate: "2018-01-01"
-summary: Students' attitudes towards writing...
+description: "Students' attitudes towards writing..."
 categories:
   - Motivation
 image: /research/ee_sz_md_2017/featured.png
 image-alt: "Title of the article as published in Educational Psychology Review."
+citation:
+  type: article-journal
+  container-title: "Educational Psychology Review"
+  volume: "30"
+  issue: "3"
+  page: "827-856"
+  pdf-url: "https://www.mldebusklane.com/research/ee_sz_md_2017/ee_sz_md_2017.pdf"
 ---
 ::: {.column-page-inset .text-center}
 ```{=html}

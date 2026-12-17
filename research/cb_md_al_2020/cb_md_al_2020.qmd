@@ -1,16 +1,30 @@
 ---
 title: "Engagement profiles of elementary students in urban schools"
-authors: [Christine L. Bae, M. L. DeBusk-Lane & Ashlee M. Lester]
+author:
+  - name:
+      given: "Christine L."
+      family: "Bae"
+  - name:
+      given: "M. L."
+      family: "DeBusk-Lane"
+  - name:
+      given: "Ashlee M."
+      family: "Lester"
 date: "2020-05-28"
 doi: "10.1016/j.cedpsych.2020.101880"
-publishDate: "2020-05-28"
-summary: A person-centered look at how elementary students' engagement clusters into distinct profiles.
+description: "A person-centered look at how elementary students' engagement clusters into distinct profiles."
 categories:
   - Motivation
   - Engagement
   - LPA
 image: /research/cb_md_al_2020/featured.png
 image-alt: "Bar chart of global, cognitive, social, behavioral and affective engagement means across four elementary engagement profiles."
+citation:
+  type: article-journal
+  container-title: "Contemporary Educational Psychology"
+  volume: "62"
+  number: "101880"
+  pdf-url: "https://www.mldebusklane.com/research/cb_md_al_2020/cb_md_al_2020.pdf"
 ---
 
 ::: {.column-page-inset .text-center}

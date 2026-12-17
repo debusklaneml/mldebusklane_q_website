@@ -669,7 +669,8 @@ html.dark-mode body #quarto-appendix {
 html.dark-mode body #quarto-appendix h2,
 html.dark-mode body #quarto-appendix .quarto-appendix-secondary-label,
 html.dark-mode body #quarto-appendix div,
-html.dark-mode body #quarto-appendix .csl-entry {
+html.dark-mode body #quarto-appendix .csl-entry,
+html.dark-mode body #quarto-appendix .csl-entry * {
   color: var(--terminal-text) !important;
 }
 
@@ -680,6 +681,22 @@ html.dark-mode body #quarto-appendix .csl-entry {
 /* Hide the title block completely by default (for posts) */
 #title-block-header {
   display: none !important;
+}
+
+/* Research pages have no title in the body, so show theirs (title, authors, DOI) */
+body.research-page #title-block-header {
+  display: block !important;
+  background: none !important;
+  margin-bottom: 1.5rem;
+}
+body.research-page #title-block-header .title {
+  color: var(--terminal-text) !important;
+  font-size: 1.6rem;
+  line-height: 1.35;
+}
+body.research-page .quarto-title-meta-heading {
+  color: var(--terminal-text);
+  opacity: 0.7;
 }
 
 /* Show title block on index.html only, but without banner styling */
