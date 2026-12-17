@@ -3,6 +3,7 @@ project:
 
 website:
   title: "M. L. DeBusk-Lane, Ph.D."
+  site-url: https://mldebusklane.com
   search: false
   navbar:
     right:
@@ -29,6 +30,8 @@ format:
       - terminal.css
       - terminal-quarto-bridge.css
       - styles.css
+    include-in-header:
+      - theme-init.html
     include-after-body:
       - theme-toggle.html
     toc: true

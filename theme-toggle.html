@@ -7,14 +7,8 @@
 (function() {
   'use strict';
 
-  // Check for saved theme preference or default to dark mode
-  const currentTheme = localStorage.getItem('theme') || 'dark';
-
-  // Apply theme on page load (before page renders to prevent flash)
-  if (currentTheme === 'dark') {
-    document.documentElement.classList.add('dark-mode');
-    document.body.classList.add('dark-mode');
-  }
+  // The theme class is applied to <html> early by theme-init.html (in <head>).
+  const currentTheme = document.documentElement.classList.contains('dark-mode') ? 'dark' : 'light';
 
   // Create and inject theme toggle button
   function createThemeToggle() {
@@ -38,10 +32,7 @@
 
   // Toggle theme function
   function toggleTheme() {
-    const html = document.documentElement;
-    const body = document.body;
-    const isDark = body.classList.toggle('dark-mode');
-    html.classList.toggle('dark-mode');
+    const isDark = document.documentElement.classList.toggle('dark-mode');
 
     const theme = isDark ? 'dark' : 'light';
 

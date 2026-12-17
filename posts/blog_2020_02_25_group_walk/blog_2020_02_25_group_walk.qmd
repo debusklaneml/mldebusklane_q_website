@@ -1,5 +1,5 @@
 ---
-title: group_walk
+title: "Exploring group_walk"
 date: '2020-02-25'
 image: /posts/blog_2020_02_25_group_walk/dplyr.png
 categories:
@@ -37,7 +37,7 @@ iris %>%
 
 You'll notice that aside from the 4 numeric species attributes (Sepal & Petal length and width), there is an identification/classification variable (actually a factor variable) that denotes which `Species` each flower is.
 
-For this demonstration, I'd like to create three seperate '.xlsx' files simply based on this identification. What would be helpful, in the end, is to have each file named after this identification.
+For this demonstration, I'd like to create three separate '.xlsx' files simply based on this identification. What would be helpful, in the end, is to have each file named after this identification.
 
 Thankfully, the `{dplyr}` package has made this super simple.
 

@@ -16,7 +16,7 @@
 }
 
 /* Dark Mode Variables */
-body.dark-mode {
+html.dark-mode body {
   --terminal-bg: #1a1a1a;
   --terminal-text: #ffffff;
   --terminal-link: #66b3ff;
@@ -40,17 +40,17 @@ body {
 }
 
 /* Ensure all text elements inherit the correct color */
-body.dark-mode,
-body.dark-mode p,
-body.dark-mode h1,
-body.dark-mode h2,
-body.dark-mode h3,
-body.dark-mode h4,
-body.dark-mode h5,
-body.dark-mode h6,
-body.dark-mode div,
-body.dark-mode span,
-body.dark-mode li {
+html.dark-mode body,
+html.dark-mode body p,
+html.dark-mode body h1,
+html.dark-mode body h2,
+html.dark-mode body h3,
+html.dark-mode body h4,
+html.dark-mode body h5,
+html.dark-mode body h6,
+html.dark-mode body div,
+html.dark-mode body span,
+html.dark-mode body li {
   color: var(--terminal-text) !important;
 }
 
@@ -112,8 +112,8 @@ body.dark-mode li {
   color: var(--terminal-accent) !important;
 }
 
-body.dark-mode .nav-link:hover,
-body.dark-mode .nav-link.active {
+html.dark-mode body .nav-link:hover,
+html.dark-mode body .nav-link.active {
   background-color: #333333;
 }
 
@@ -141,7 +141,7 @@ body.dark-mode .nav-link.active {
   z-index: 1001;
 }
 
-body.dark-mode .theme-toggle {
+html.dark-mode body .theme-toggle {
   background: transparent;
   border: none;
 }
@@ -216,13 +216,13 @@ pre code {
 }
 
 /* Quarto syntax highlighting adjustment */
-body.dark-mode .sourceCode,
-body.dark-mode pre {
+html.dark-mode body .sourceCode,
+html.dark-mode body pre {
   background-color: #2a2a2a;
   border-color: #666;
 }
 
-body.dark-mode code {
+html.dark-mode body code {
   background-color: #2a2a2a;
 }
 
@@ -269,7 +269,7 @@ body.dark-mode code {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
 
-body.dark-mode .quarto-grid-item:hover {
+html.dark-mode body .quarto-grid-item:hover {
   box-shadow: 0 4px 8px rgba(255, 255, 255, 0.1);
 }
 
@@ -465,7 +465,7 @@ th {
   font-weight: 700;
 }
 
-body.dark-mode th {
+html.dark-mode body th {
   background-color: #2a2a2a;
 }
 
@@ -508,7 +508,7 @@ hr {
   margin: 1em 0;
 }
 
-body.dark-mode .cell-output-display {
+html.dark-mode body .cell-output-display {
   border-color: var(--terminal-border);
 }
 
@@ -661,15 +661,15 @@ i, .bi, .fa {
   border-color: var(--terminal-border);
 }
 
-body.dark-mode #quarto-appendix {
+html.dark-mode body #quarto-appendix {
   background-color: var(--terminal-bg);
   border-top-color: var(--terminal-border);
 }
 
-body.dark-mode #quarto-appendix h2,
-body.dark-mode #quarto-appendix .quarto-appendix-secondary-label,
-body.dark-mode #quarto-appendix div,
-body.dark-mode #quarto-appendix .csl-entry {
+html.dark-mode body #quarto-appendix h2,
+html.dark-mode body #quarto-appendix .quarto-appendix-secondary-label,
+html.dark-mode body #quarto-appendix div,
+html.dark-mode body #quarto-appendix .csl-entry {
   color: var(--terminal-text) !important;
 }
 
@@ -711,7 +711,7 @@ body:has(main.content > div[style*="text-align: center"]) #title-block-header .t
   font-weight: 500;
 }
 
-body.dark-mode .quarto-category {
+html.dark-mode body .quarto-category {
   background-color: #2a2a2a;
   border-color: var(--terminal-border);
 }
@@ -728,7 +728,7 @@ body.dark-mode .quarto-category {
   font-size: 0.9em;
 }
 
-body.dark-mode .post-metadata {
+html.dark-mode body .post-metadata {
   border-top-color: var(--terminal-border);
   color: var(--terminal-text);
 }

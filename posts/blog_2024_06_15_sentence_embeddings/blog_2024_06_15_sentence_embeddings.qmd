@@ -1,10 +1,8 @@
 ---
 title: "Stuff I Use 001: Sentence Embeddings for Classification"
 description: "Stuff I Use is a blog series where I try to document advanced cool or interesting methods that I get to use on a day to day basis."
-date: 06-15-2024
+date: "2024-06-15"
 categories: [R, Python, Transformers, NLP] # self-defined categories
-citation:
-  url: https://www.mldebusklane.com/posts/blog_2024_06_15_sentence_embeddings/blog_2024_06_15_sentence_embeddings.html
 image: /posts/blog_2024_06_15_sentence_embeddings/hf.png
 draft: false
 ---
@@ -25,7 +23,6 @@ pacman::p_load(tidyverse, here, pins, janitor, readxl,
 ### Set Up Functions and Python Env:
 ```{r}
 #| eval: false
-source(here('src', 'embed_process.R'))
 use_condaenv(condaenv = 'embed', required = TRUE)
 source_python(here('src', 'embed.py'))
 ```
@@ -34,16 +31,15 @@ A few notes: The `use_condaenv` is a pre-established conda environment that matc
 
 ```{r}
 #| echo: false
-# source(here('src', 'embed_process.R'))
 use_condaenv(condaenv = 'embed', required = TRUE)
 source_python(here('src', 'embed.py'))
 ```
 
 ## Review Key Functions: 
 
-This function is saved within the earlier sourced R script, `embed_process.R`.
+I normally keep this in a separate R script; here it's defined inline.
 
-In all there are three functions here. The overall management function, and two internals that compute cosign similarity and another that situates the matrices to compute the similarity scores on a row by row basis. 
+In all there are three functions here. The overall management function, and two internals that compute cosine similarity and another that situates the matrices to compute the similarity scores on a row by row basis. 
 
 Inputs:
 
@@ -168,4 +164,4 @@ gt(classification_probs) |>
   )
 ```
 
-Overall, once you have your scripts in place and your conda environment situated, it's easy to compute cosine (it's quick with some matrix algebra) and align your labels to each row of your open-ended utterances or whatever else you're interested in aligning. On my computer without any GPU assistance, the embeddings are generated around 50/second. The cosign computation is maybe less than a couple seconds for about 5k rows and 5 labels. 
+Overall, once you have your scripts in place and your conda environment situated, it's easy to compute cosine (it's quick with some matrix algebra) and align your labels to each row of your open-ended utterances or whatever else you're interested in aligning. On my computer without any GPU assistance, the embeddings are generated around 50/second. The cosine computation is maybe less than a couple seconds for about 5k rows and 5 labels. 

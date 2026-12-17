@@ -7,7 +7,6 @@ categories:
   - Simulation
   - R
 engine: knitr
-embed-resources: true
 ---
 
 # Simulation: Part 0

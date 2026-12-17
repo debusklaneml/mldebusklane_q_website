@@ -1,0 +1,23 @@
+---
+title: "Engagement profiles of elementary students in urban schools"
+authors: [Christine L. Bae, M. L. DeBusk-Lane & Ashlee M. Lester]
+date: "2020-05-28"
+doi: "10.1016/j.cedpsych.2020.101880"
+publishDate: "2020-05-28"
+summary: A person-centered look at how elementary students' engagement clusters into distinct profiles.
+categories:
+  - Motivation
+  - Engagement
+  - LPA
+image: /research/cb_md_al_2020/featured.png
+---
+
+::: {.column-page-inset .text-center}
+```{=html}
+<a class="btn btn-outline-danger btn-lg" href="/research/cb_md_al_2020/cb_md_al_2020.pdf" target="_blank" rel="noopener">PDF</a>
+```
+:::
+
+![](featured.png){.img-fluid .mx-auto .d-block}
+
+This study identified engagement profiles and examined their relations to student characteristics (gender, grade, socioeconomic status) as well as mathematics and reading achievement among elementary students attending urban schools in the southeastern part of the United States (N = 564). Using latent profile analysis, four engagement profiles were identified including a Moderately Engaged, Globally Disengaged, Affectively Disengaged, and Behaviorally Disengaged profile. Subsequent analyses showed that grade level was a statistically significant predictor of profile membership, and the Moderately Engaged profile was associated with higher mathematics achievement compared to the Affectively Disengaged profile. Results contribute to the growing body of person-centered work that indicates that students' engagement cluster into unique configurations of global, behavioral, affective, cognitive, and social engagement, which have important implications for their academic achievement.

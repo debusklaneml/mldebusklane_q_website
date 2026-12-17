@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.8.26">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -10,6 +10,9 @@
 
 <title>Implicit Theories, Working Memory, and Cognitive Load: Impacts on Creative Thinking – M. L. DeBusk-Lane, Ph.D.</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -29,15 +32,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="../../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="../../site_libs/quarto-html/axe/axe-check.js" type="module"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-06278a9ea4ee378fa46f05f7323cc9f2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-1952c3b92959269188bba7173fa7e1d9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -55,6 +57,13 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+// Apply the saved theme before first paint so dark-mode visitors don't see a light flash.
+(function () {
+  var theme = localStorage.getItem('theme') || 'dark';
+  if (theme === 'dark') document.documentElement.classList.add('dark-mode');
+})();
+</script>
 
 
 <link rel="stylesheet" href="../../fonts.css">
@@ -147,7 +156,7 @@ ul.task-list li input[type="checkbox"] {
     <div class="quarto-title-meta-heading">Doi</div>
     <div class="quarto-title-meta-contents">
       <p class="doi">
-        <a href="https://doi.org/https://doi.org/10.1177/2158244019835919">https://doi.org/10.1177/2158244019835919</a>
+        <a href="https://doi.org/10.1177/2158244019835919">10.1177/2158244019835919</a>
       </p>
     </div>
   </div>
@@ -161,7 +170,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="column-page-inset text-center">
 <a class="btn btn-outline-danger btn-lg" href="../../research/jr_cb_md_2019/jr_cb_md_2019.pdf" target="_blank" rel="noopener">PDF</a>
 </div>
-<p><img src="featured.png" class="image-fluid mx-auto d-block img-fluid"></p>
+<p><img src="featured.png" class="img-fluid mx-auto d-block"></p>
 <p>Creative thinking shares many characteristics with traditional complex tasks. We investigated whether implicit theories of creativity would affect creative thinking in a way similar to the impact of implicit theories of intelligence on academic tasks. We altered participants’ theories of creativity to be either more incremental or more entity-like. We also examined the impact of working memory (WM) and cognitive load on creative thinking. Cognitive load fully mediated the relationship between implicit theories and creative thinking, with more incremental beliefs linked to lower cognitive load. In addition, cognitive load partially mediated the relationship between WM and creative thinking. Our results support prior research showing that creative thinking draws on cognitive mechanisms similar to those utilized by other complex tasks, but the impact of implicit theories on creative thinking differs from their effect on traditional academic tasks.</p>
 
 
@@ -176,14 +185,8 @@ ul.task-list li input[type="checkbox"] {
 (function() {
   'use strict';
 
-  // Check for saved theme preference or default to dark mode
-  const currentTheme = localStorage.getItem('theme') || 'dark';
-
-  // Apply theme on page load (before page renders to prevent flash)
-  if (currentTheme === 'dark') {
-    document.documentElement.classList.add('dark-mode');
-    document.body.classList.add('dark-mode');
-  }
+  // The theme class is applied to <html> early by theme-init.html (in <head>).
+  const currentTheme = document.documentElement.classList.contains('dark-mode') ? 'dark' : 'light';
 
   // Create and inject theme toggle button
   function createThemeToggle() {
@@ -207,10 +210,7 @@ ul.task-list li input[type="checkbox"] {
 
   // Toggle theme function
   function toggleTheme() {
-    const html = document.documentElement;
-    const body = document.body;
-    const isDark = body.classList.toggle('dark-mode');
-    html.classList.toggle('dark-mode');
+    const isDark = document.documentElement.classList.toggle('dark-mode');
 
     const theme = isDark ? 'dark' : 'light';
 
@@ -325,7 +325,7 @@ ul.task-list li input[type="checkbox"] {
     }
       var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
       var mailtoRegex = new RegExp(/^mailto:/);
-        var filterRegex = new RegExp('/' + window.location.host + '/');
+        var filterRegex = new RegExp("https:\/\/mldebusklane\.com");
       var isInternal = (href) => {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
