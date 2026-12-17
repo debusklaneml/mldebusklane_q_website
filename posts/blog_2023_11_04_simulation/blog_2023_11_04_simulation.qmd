@@ -1,5 +1,5 @@
 ---
-title: 'Simulation: Part 0'
+title: 'Simulation: The Basics'
 date: '2023-11-04'
 image: /posts/blog_2023_11_04_simulation/simulated_data.png
 categories:
@@ -9,7 +9,7 @@ categories:
 engine: knitr
 ---
 
-# Simulation: Part 0
+# Simulation: The Basics
 
 ```{r}
 #| echo: false

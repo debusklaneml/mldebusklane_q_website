@@ -1,6 +1,6 @@
 ---
-title: "Stuff I Use 001: Sentence Embeddings for Classification"
-description: "Stuff I Use is a blog series where I try to document advanced cool or interesting methods that I get to use on a day to day basis."
+title: "Sentence Embeddings for Zero-Shot Classification"
+description: "Classifying open-ended text responses with sentence embeddings and cosine similarity."
 date: "2024-06-15"
 categories: [R, Python, Transformers, NLP] # self-defined categories
 image: /posts/blog_2024_06_15_sentence_embeddings/hf.png
