@@ -10,4 +10,5 @@
 
   [plugins.inputs]
     # Pinned to the version the site is developed with; bump deliberately.
-    version = "1.9.38"
+    # Must be the GitHub release tag, including the leading "v".
+    version = "v1.9.38"
