@@ -8,3 +8,7 @@
 
 **/*.quarto_ipynb
 
+
+# Rendered site: built by Netlify (netlify.toml), not committed
+/_site/
+node_modules/
