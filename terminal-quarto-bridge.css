@@ -39,6 +39,32 @@ body {
   padding-bottom: 100px;
 }
 
+/* Long-form text in a proportional font for readability. The mono font
+   (--font-stack) stays on the nav, headings, code, tables, TOC and listings. */
+main.content p,
+main.content li,
+main.content blockquote,
+main.content dd,
+main.content .csl-entry,
+.quarto-title-block .description,
+#quarto-appendix .csl-entry {
+  font-family: var(--body-font-stack);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+main.content p code,
+main.content li code {
+  font-family: var(--font-stack);
+}
+
+/* terminal.css gives <em> a fixed (dark) colour and the mono font, which made
+   italics invisible in dark mode. Let emphasis follow the surrounding text. */
+em, i:not(.bi):not([class*="fa-"]) {
+  color: inherit;
+  font-family: inherit;
+  font-size: inherit;
+}
+
 /* Ensure all text elements inherit the correct color */
 html.dark-mode body,
 html.dark-mode body p,
