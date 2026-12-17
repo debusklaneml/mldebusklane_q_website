@@ -17,9 +17,9 @@ I'm currently a Principal Applied AI Research Scientist at Gallup where I get to
 
 <div style="text-align: center; margin-top: 4em; padding-top: 2em; border-top: 1px solid var(--terminal-border);">
 
-[{{< fa brands x-twitter >}}](https://twitter.com/mldebusklane) |
-[{{< fa brands github >}}](https://github.com/debusklaneml) |
-[{{< fa brands linkedin >}}](https://linkedin.com/in/debusklaneml) |
-[{{< fa envelope >}}](mailto:mldebusklane@gmail.com)
+[{{< fa brands x-twitter title="X (Twitter)" label="X (Twitter)" >}}](https://twitter.com/mldebusklane) |
+[{{< fa brands github title="GitHub" label="GitHub" >}}](https://github.com/debusklaneml) |
+[{{< fa brands linkedin title="LinkedIn" label="LinkedIn" >}}](https://linkedin.com/in/debusklaneml) |
+[{{< fa envelope title="Email" label="Email" >}}](mailto:mldebusklane@gmail.com)
 
 </div> 

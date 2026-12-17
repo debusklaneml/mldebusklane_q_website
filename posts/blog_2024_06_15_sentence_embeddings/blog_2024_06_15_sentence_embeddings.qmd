@@ -4,6 +4,7 @@ description: "Classifying open-ended text responses with sentence embeddings and
 date: "2024-06-15"
 categories: [R, Python, Transformers, NLP] # self-defined categories
 image: /posts/blog_2024_06_15_sentence_embeddings/hf.png
+image-alt: "The Hugging Face logo, a smiling emoji with open hands."
 draft: false
 ---
 

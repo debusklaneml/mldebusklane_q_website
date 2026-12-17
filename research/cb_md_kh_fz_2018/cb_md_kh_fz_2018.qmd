@@ -10,6 +10,7 @@ categories:
   - SEM
   - Measurement Invariance
 image: /research/cb_md_kh_fz_2018/featured.png
+image-alt: "Table of model fit statistics for structural invariance tests across school socioeconomic groups."
 ---
 
 ::: {.column-page-inset .text-center}
@@ -18,6 +19,6 @@ image: /research/cb_md_kh_fz_2018/featured.png
 ```
 :::
 
-![](featured.png){.img-fluid .mx-auto .d-block}
+![](featured.png){.img-fluid .mx-auto .d-block fig-alt="Table of model fit statistics for structural invariance tests across school socioeconomic groups."}
 
 The purpose of this study was to develop and validate a survey of opportunities to participate (OtP) in science that will allow educators and researchers to closely approximate the types of learning opportunities students have in science classrooms. Additionally, we examined whether and how opportunity gaps in science learning may exist across schools with different socio- economic levels. The OtP in science survey consists of four dimensions that include acquiring foundational knowledge, planning an investigation, conducting an investigation, and using evidence to communicate findings. A total of 1214 middle school students across 8 diverse school districts completed the survey. Tests of reliability, construct validity, measurement invariance, and external validity were conducted using data collected at the beginning and end of the school year. Results showed evidence that the OtP in science survey scores were internally reliable, invariant across school socioeconomic groups across and time points (i.e., lacking systematic biases in responses by group or time point), and externally valid. Given that scores from the survey were reliable and valid indicators of the four dimensions of interest, structural invariance tests were conducted to examine possible differences in OtP in science across schools from high, middle, and low socioeconomic backgrounds. Findings demonstrate specific ways opportunity gaps to learn science manifest in lower income schools. We discuss the implications of these gaps for science instruction, professional development, policy, and diverse students’ interest and achievement in science, and propose several lines of future study.

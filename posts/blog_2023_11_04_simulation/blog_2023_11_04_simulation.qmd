@@ -2,6 +2,7 @@
 title: 'Simulation: The Basics'
 date: '2023-11-04'
 image: /posts/blog_2023_11_04_simulation/simulated_data.png
+image-alt: "Scatterplot of simulated data with a fitted regression line."
 categories:
   - Code
   - Simulation
@@ -57,6 +58,7 @@ simulated_data <- tibble(x_1 = x_1, y = y)
 To get a better sense of this relationship, it's always great to visualize it. 
 
 ```{r}
+#| fig-alt: "Scatterplot titled Simulated Data for OLS: points rise linearly with x_1 around the true regression line, drawn in blue."
 #| warning: false
 ggplot(simulated_data, aes(x = x_1, y = y)) +
   geom_point(alpha = 0.5) +

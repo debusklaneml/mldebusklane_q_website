@@ -18,7 +18,7 @@ website:
   page-footer:
     background: dark
     left: Copyright 2026, M.L. DeBusk-Lane, Ph.D.
-    right: Built with {{< fa heart title="a heart" >}}, [{{< fa brands github title="GitHub octocat logo" >}}](https://github.com/debusklaneml/mldebusklane_q_website/tree/master){target=_blank}, and [Quarto](https://quarto.org/){target=_blank}
+    right: Built with {{< fa heart title="a heart" label="love" >}}, [{{< fa brands github title="Site source on GitHub" label="Site source on GitHub" >}}](https://github.com/debusklaneml/mldebusklane_q_website/tree/master){target=_blank}, and [Quarto](https://quarto.org/){target=_blank}
 
 
 

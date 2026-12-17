@@ -9,6 +9,7 @@ categories:
   - Motivation
   - LPA
 image: /research/cb_md_2018/featured.png
+image-alt: "Bar chart of mastery, performance-approach, performance-avoid and self-efficacy means for three grade 6 motivation belief profiles."
 ---
 
 ::: {.column-page-inset .text-center}
@@ -17,6 +18,6 @@ image: /research/cb_md_2018/featured.png
 ```
 :::
 
-![](featured.png){.img-fluid .mx-auto .d-block}
+![](featured.png){.img-fluid .mx-auto .d-block fig-alt="Bar chart of mastery, performance-approach, performance-avoid and self-efficacy means for three grade 6 motivation belief profiles."}
 
 Using a person-centered approach, this study examined science motivation belief (achievement goals and self-efficacy) profiles among middle school students (N = 1443). Three profiles were identified across grades: confidently mastery, high all, and low confidence/low mastery. For grades 6 (n = 520) and 7 (n = 307), a fourth profile, indifferent, and for grade 8 (n = 613), two new profiles, low all and performance-driven, were identified at the end of the school year. Results from latent transition analyses showed relatively stable profile membership; 42--89% of students remained in the same profile between time points. Classroom goal structures predicted profile membership and were aligned to students' personal goal endorsements. Evidence was also found for the association between profile and science achievement. Confidently mastery students demonstrated the highest science achievement, whereas performance was lower for all other profiles, with low confidence/low mastery students generally demonstrating the lowest science achievement.

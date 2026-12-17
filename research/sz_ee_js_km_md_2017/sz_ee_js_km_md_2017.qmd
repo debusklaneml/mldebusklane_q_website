@@ -8,6 +8,7 @@ summary: A look at students' writing attitudes through drawings.
 categories:
   - Motivation
 image: /research/sz_ee_js_km_md_2017/featured.png
+image-alt: "A student's drawing: a student slumped at a desk labeled 'No writing', and writing thrown in a trash can labeled 'That's better'."
 ---
 ::: {.column-page-inset .text-center}
 ```{=html}
@@ -15,6 +16,6 @@ image: /research/sz_ee_js_km_md_2017/featured.png
 ```
 :::
 
-![](featured.png){.img-fluid .mx-auto .d-block}
+![](featured.png){.img-fluid .mx-auto .d-block fig-alt="A student's drawing: a student slumped at a desk labeled 'No writing', and writing thrown in a trash can labeled 'That's better'."}
 
 Students’ literacy experiences and beliefs can have profound effects on their motivation, engagement, and learning. The authors explore tools that teachers can use to better understand students’ writing experiences and beliefs.

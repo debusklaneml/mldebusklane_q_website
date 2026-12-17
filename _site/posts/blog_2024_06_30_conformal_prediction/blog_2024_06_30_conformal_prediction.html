@@ -260,7 +260,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-3-1.png" class="img-fluid figure-img" alt="Scatterplot of 10,000 simulated points: y climbs steeply at both ends of x (from -2 to 2) and is flat in the middle, with the spread widening toward the edges." width="672"></p>
 </figure>
 </div>
 </div>
@@ -287,7 +287,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-4-1.png" class="img-fluid figure-img" alt="Scatterplot of simulated data: y rises in an S-shaped curve to a peak near x = 0.3 and then dips, with the spread growing as x moves away from zero." width="672"></p>
 </figure>
 </div>
 </div>
@@ -357,7 +357,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-8-1.png" class="img-fluid figure-img" alt="Two panels of test-set predictions against x: the linear model gives a straight line, while the spline model follows the curve, peaking near x = 0.3." width="672"></p>
 </figure>
 </div>
 </div>
@@ -394,7 +394,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-9-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-9-1.png" class="img-fluid figure-img" alt="Histogram of absolute validation errors for the linear model, with two humps and a vertical line at the 95th percentile, near 0.95." width="672"></p>
 </figure>
 </div>
 </div>
@@ -418,7 +418,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-10-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-10-1.png" class="img-fluid figure-img" alt="Histogram of absolute validation errors for the spline model, mostly below 0.1, with a vertical line at the 95th percentile, near 0.25." width="672"></p>
 </figure>
 </div>
 </div>
@@ -484,7 +484,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-12-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-12-1.png" class="img-fluid figure-img" alt="Linear-model predictions against observed y for 100 test points, each with a wide conformal prediction interval." width="672"></p>
 </figure>
 </div>
 </div>
@@ -509,7 +509,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-13-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-13-1.png" class="img-fluid figure-img" alt="Linear-model predictions and conformal intervals against x: a straight, constant-width band that misses the curved data shown in green." width="672"></p>
 </figure>
 </div>
 </div>
@@ -534,7 +534,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-15-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-15-1.png" class="img-fluid figure-img" alt="Spline-model predictions against observed y for all test points, with narrow conformal intervals along the diagonal." width="672"></p>
 </figure>
 </div>
 </div>
@@ -563,7 +563,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-16-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-16-1.png" class="img-fluid figure-img" alt="Spline-model predictions and conformal intervals against x, a constant-width band that follows the curved green data." width="672"></p>
 </figure>
 </div>
 </div>
@@ -582,7 +582,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-17-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-17-1.png" class="img-fluid figure-img" alt="Spline predictions in blue with constant-width conformal bounds in orange over the observed data; some points at the right fall outside the bounds." width="672"></p>
 </figure>
 </div>
 </div>
@@ -663,7 +663,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-19-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-19-1.png" class="img-fluid figure-img" alt="Spline predictions with quantile-based conformal intervals against x, wider where the data are more spread out." width="672"></p>
 </figure>
 </div>
 </div>
@@ -680,7 +680,7 @@ spline_mod |   gam | -8746.0 (&gt;.999) | -8745.9 (&gt;.999) | -8672.6 (&gt;.999
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-20-1.png" class="img-fluid figure-img" width="672"></p>
+<p><img src="blog_2024_06_30_conformal_prediction_files/figure-html/unnamed-chunk-20-1.png" class="img-fluid figure-img" alt="Spline predictions in blue with quantile-based conformal bounds in orange that widen where the data spread more." width="672"></p>
 </figure>
 </div>
 </div>
@@ -1187,7 +1187,7 @@ L. DeBusk-Lane, M. 2024. <span>“Conformal Prediction.”</span> June 30.
       &nbsp;
     </div>
     <div class="nav-footer-right">
-<p>Built with <i class="fa-solid fa-heart" title="a heart" aria-label="heart"></i>, <a href="https://github.com/debusklaneml/mldebusklane_q_website/tree/master" target="_blank"><i class="fa-brands fa-github" title="GitHub octocat logo" aria-label="github"></i></a>, and <a href="https://quarto.org/" target="_blank">Quarto</a></p>
+<p>Built with <i class="fa-solid fa-heart" title="a heart" aria-label="love"></i>, <a href="https://github.com/debusklaneml/mldebusklane_q_website/tree/master" target="_blank"><i class="fa-brands fa-github" title="Site source on GitHub" aria-label="Site source on GitHub"></i></a>, and <a href="https://quarto.org/" target="_blank">Quarto</a></p>
 </div>
   </div>
 </footer>

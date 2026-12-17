@@ -2,6 +2,7 @@
 title: "Exploring group_walk"
 date: '2020-02-25'
 image: /posts/blog_2020_02_25_group_walk/dplyr.png
+image-alt: "The dplyr hex logo: colorful pliers on a dark background."
 categories:
   - Code
   - R

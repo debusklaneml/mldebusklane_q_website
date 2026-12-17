@@ -10,6 +10,7 @@ categories:
   - Engagement
   - LPA
 image: /research/cb_md_al_2020/featured.png
+image-alt: "Bar chart of global, cognitive, social, behavioral and affective engagement means across four elementary engagement profiles."
 ---
 
 ::: {.column-page-inset .text-center}
@@ -18,6 +19,6 @@ image: /research/cb_md_al_2020/featured.png
 ```
 :::
 
-![](featured.png){.img-fluid .mx-auto .d-block}
+![](featured.png){.img-fluid .mx-auto .d-block fig-alt="Bar chart of global, cognitive, social, behavioral and affective engagement means across four elementary engagement profiles."}
 
 This study identified engagement profiles and examined their relations to student characteristics (gender, grade, socioeconomic status) as well as mathematics and reading achievement among elementary students attending urban schools in the southeastern part of the United States (N = 564). Using latent profile analysis, four engagement profiles were identified including a Moderately Engaged, Globally Disengaged, Affectively Disengaged, and Behaviorally Disengaged profile. Subsequent analyses showed that grade level was a statistically significant predictor of profile membership, and the Moderately Engaged profile was associated with higher mathematics achievement compared to the Affectively Disengaged profile. Results contribute to the growing body of person-centered work that indicates that students' engagement cluster into unique configurations of global, behavioral, affective, cognitive, and social engagement, which have important implications for their academic achievement.
