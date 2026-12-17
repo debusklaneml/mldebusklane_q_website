@@ -1,0 +1,14 @@
+# Netlify builds the site: the Quarto plugin installs Quarto and runs
+# `quarto render`, and Netlify publishes _site. Rendered output is not
+# committed. Frozen computations in _freeze/ ARE committed, so posts with
+# R/Python code render without R or Python on the build machine.
+[build]
+  publish = "_site"
+
+[[plugins]]
+  package = "@quarto/netlify-plugin-quarto"
+
+  [plugins.inputs]
+    # Pinned to the version the site is developed with; bump deliberately.
+    # Must be the GitHub release tag, including the leading "v".
+    version = "v1.9.38"

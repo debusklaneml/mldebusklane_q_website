@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "description": "Netlify build plugin for the Quarto site (see netlify.toml).",
+  "dependencies": {
+    "@quarto/netlify-plugin-quarto": "^0.0.5"
+  }
+}
