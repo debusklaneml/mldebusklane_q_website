@@ -1,0 +1,900 @@
+[
+  {
+    "id": "p-bae2017sree",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Engaging students in science: Measurement invariance of science practices across middle school grades and socioeconomic subgroups",
+    "genre": "Paper presentation",
+    "event-title": "Society for Research on Educational Effectiveness Conference"
+  },
+  {
+    "id": "p-bae2017apa",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Hayes",
+        "given": "K."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Student engagement in middle school science: Findings across socioeconomic subgroups",
+    "genre": "Poster presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "Washington, DC"
+  },
+  {
+    "id": "p-bae2018aera",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Hayes",
+        "given": "K."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Student engagement in middle school science: Findings across socioeconomic subgroups",
+    "genre": "Paper presentation",
+    "event-title": "Annual Meeting of the American Educational Research Association",
+    "event-place": "New York, NY"
+  },
+  {
+    "id": "p-bae2018apa",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Profiles of motivation in middle school science: Links to classroom structures and achievement",
+    "genre": "Poster presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "San Francisco, CA"
+  },
+  {
+    "id": "p-debusklane2026aapor",
+    "type": "speech",
+    "author": [
+      {
+        "family": "DeBusk-Lane",
+        "given": "M., et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    },
+    "title": "A machine learning approach to estimating questionnaire length in 105 countries",
+    "genre": "Paper presentation",
+    "event-title": "Annual Conference of the American Association for Public Opinion Research",
+    "event-place": "Los Angeles, CA"
+  },
+  {
+    "id": "p-debusklane2025aapor-phone",
+    "type": "speech",
+    "author": [
+      {
+        "family": "DeBusk-Lane",
+        "given": "M., et al."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "Evaluating AI-driven telephone surveys: Insights from experimental testing",
+    "genre": "Paper presentation",
+    "event-title": "Annual Conference of the American Association for Public Opinion Research",
+    "event-place": "St. Louis, MO"
+  },
+  {
+    "id": "p-debusklane2024hfes",
+    "type": "speech",
+    "author": [
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2024
+        ]
+      ]
+    },
+    "title": "Automating the identification of team-based leadership and teamwork characteristics using LLMs",
+    "genre": "Paper presentation",
+    "event-title": "Annual Meeting of the Human Factors and Ergonomics Society",
+    "event-place": "Phoenix, AZ"
+  },
+  {
+    "id": "p-debusklane2025aapor-global",
+    "type": "speech",
+    "author": [
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Srinivasan",
+        "given": "R."
+      },
+      {
+        "family": "Leon",
+        "given": "M."
+      },
+      {
+        "family": "Marlar",
+        "given": "J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025
+        ]
+      ]
+    },
+    "title": "Harnessing AI for data collection: A global perspective",
+    "genre": "Paper presentation",
+    "event-title": "Annual Conference of the American Association for Public Opinion Research",
+    "event-place": "St. Louis, MO"
+  },
+  {
+    "id": "p-debusklane2020aera",
+    "type": "speech",
+    "author": [
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      },
+      {
+        "family": "Lester",
+        "given": "Ashlee M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "title": "Student engagement in urban elementary schools: A variable- and person-centered approach",
+    "genre": "Paper presentation",
+    "event-title": "Annual Meeting of the American Educational Research Association",
+    "event-place": "San Francisco, CA"
+  },
+  {
+    "id": "p-debusklane2017aps",
+    "type": "speech",
+    "author": [
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Students' engagement in middle school science: Measurement invariance and group mean comparisons across language subgroups",
+    "genre": "Poster presentation",
+    "event-title": "Annual Convention of the Association for Psychological Science",
+    "event-place": "Boston, MA"
+  },
+  {
+    "id": "p-debusklane2018aera-cbi",
+    "type": "speech",
+    "author": [
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Gnilka",
+        "given": "P."
+      },
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      },
+      {
+        "family": "Akcil",
+        "given": "S."
+      },
+      {
+        "family": "Fee",
+        "given": "H."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Counselor Burnout Inventory: Factor structure and measurement invariance across U.S. and Turkish professional school counselors",
+    "genre": "Paper presentation",
+    "event-title": "Annual Meeting of the American Educational Research Association",
+    "event-place": "New York, NY"
+  },
+  {
+    "id": "p-debusklane2018aera-wse",
+    "type": "speech",
+    "author": [
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Lester",
+        "given": "Ashlee M."
+      },
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Understanding profiles of writing self-efficacy through mixed methods analysis",
+    "genre": "Poster presentation",
+    "event-title": "Annual Meeting of the American Educational Research Association",
+    "event-place": "New York, NY"
+  },
+  {
+    "id": "p-ekholm2017aera",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Ekholm",
+        "given": "E."
+      },
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Clarifying an elusive construct: A systematic review of writing attitudes",
+    "genre": "Paper presentation",
+    "event-title": "Annual Meeting of the American Educational Research Association",
+    "event-place": "San Antonio, TX"
+  },
+  {
+    "id": "p-gnilka2017aps",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Gnilka",
+        "given": "P."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Moate",
+        "given": "R."
+      },
+      {
+        "family": "Rice",
+        "given": "K."
+      },
+      {
+        "family": "Ashby",
+        "given": "J."
+      },
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Perfectionism and the HEXACO model of personality",
+    "genre": "Paper presentation",
+    "event-title": "Annual Convention of the Association for Psychological Science",
+    "event-place": "Boston, MA"
+  },
+  {
+    "id": "p-jackson2016apa",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Jackson",
+        "given": "L."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      },
+      {
+        "family": "Baker",
+        "given": "A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "title": "A qualitative study on the collective efficacy and belongingness of undergraduate students",
+    "genre": "Paper presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "Denver, CO"
+  },
+  {
+    "id": "p-lester2018apa-afterschool",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Lester",
+        "given": "Ashlee M."
+      },
+      {
+        "family": "Chow",
+        "given": "J."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Adolescent participation in afterschool programs: A systematic review and meta-analysis",
+    "genre": "Poster presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "San Francisco, CA"
+  },
+  {
+    "id": "p-lester2017vcu",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Lester",
+        "given": "A. M., DeBusk-Lane, M., Ekholm, E., Kunemund, R., Sterrett, B., Hope, S., . . . Zumbrunn, S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Making schools more inclusive, inviting, and supportive: A community perspective",
+    "genre": "Poster presentation",
+    "event-title": "Racial Disproportionality, School Discipline, and Future Directions Symposium, Virginia Commonwealth University",
+    "event-place": "Richmond, VA"
+  },
+  {
+    "id": "p-lester2019aera",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Lester",
+        "given": "Ashlee M."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Siegel-Hawley",
+        "given": "G."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "title": "Investigating profiles of school level demographic change in relation to racial disproportionality in discipline",
+    "genre": "Paper presentation",
+    "event-title": "Annual Meeting of the American Educational Research Association",
+    "event-place": "Toronto, Canada"
+  },
+  {
+    "id": "p-lester2018apa-wse",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Lester",
+        "given": "Ashlee M."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Investigating profiles of students' writing self-efficacy: A mixed methods approach",
+    "genre": "Poster presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "San Francisco, CA"
+  },
+  {
+    "id": "p-love2016apa",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Love",
+        "given": "S."
+      },
+      {
+        "family": "Rufer",
+        "given": "L."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "title": "Exploring student athlete motivation in academics and athletics",
+    "genre": "Paper presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "Denver, CO"
+  },
+  {
+    "id": "p-maese2022apha",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Maese",
+        "given": "E."
+      },
+      {
+        "family": "Diego-Rosell",
+        "given": "P."
+      },
+      {
+        "family": "Srinivasan",
+        "given": "R."
+      },
+      {
+        "family": "Bikus",
+        "given": "Z."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Davoodi",
+        "given": "T."
+      },
+      {
+        "family": "Van Klinken",
+        "given": "M."
+      },
+      {
+        "family": "Foy",
+        "given": "D."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022
+        ]
+      ]
+    },
+    "title": "Food insecurity in context: Developing mental models of local knowledge in Halabja, Iraq",
+    "genre": "Conference presentation",
+    "event-title": "Annual Meeting of the American Public Health Association"
+  },
+  {
+    "id": "p-marrs2017apa",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Marrs",
+        "given": "S. A."
+      },
+      {
+        "family": "Zumbrunn",
+        "given": "S. K."
+      },
+      {
+        "family": "Jackson",
+        "given": "L. O."
+      },
+      {
+        "family": "Ekholm",
+        "given": "E."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Exploring elementary students' preferences for writing tasks",
+    "genre": "Poster presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "Washington, DC"
+  },
+  {
+    "id": "p-redifer2017aps",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Redifer",
+        "given": "J."
+      },
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Cognitive load mediates the relationship between implicit beliefs and creative thinking scores",
+    "genre": "Poster presentation",
+    "event-title": "Annual Convention of the Association for Psychological Science",
+    "event-place": "Boston, MA"
+  },
+  {
+    "id": "p-siegelhawley2019aera",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Siegel-Hawley",
+        "given": "G."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Lester",
+        "given": "Ashlee M."
+      },
+      {
+        "family": "Naff",
+        "given": "D."
+      },
+      {
+        "family": "Palencia",
+        "given": "V."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "title": "Race, place, and exclusion: The metropolitan landscape of racial inequity in school discipline",
+    "genre": "Paper presentation",
+    "event-title": "Annual Meeting of the American Educational Research Association",
+    "event-place": "Toronto, Canada"
+  },
+  {
+    "id": "p-sjogren2021aera",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Sjogren",
+        "given": "A."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Bae",
+        "given": "Christine L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021
+        ]
+      ]
+    },
+    "title": "Student engagement across contexts",
+    "genre": "Symposium",
+    "event-title": "Annual Meeting of the American Educational Research Association (virtual)"
+  },
+  {
+    "id": "p-stringer2016apa",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Stringer",
+        "given": "J."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      },
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      },
+      {
+        "family": "Walsh",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "title": "Academic self-concept: A qualitative approach",
+    "genre": "Paper presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "Denver, CO"
+  },
+  {
+    "id": "p-zumbrunn2016apa",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      },
+      {
+        "family": "Ekholm",
+        "given": "E."
+      },
+      {
+        "family": "Stringer",
+        "given": "J."
+      },
+      {
+        "family": "McKnight",
+        "given": "K."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016
+        ]
+      ]
+    },
+    "title": "Exploring the experience of writing through student drawings",
+    "genre": "Paper presentation",
+    "event-title": "Annual Convention of the American Psychological Association",
+    "event-place": "Denver, CO"
+  },
+  {
+    "id": "p-zumbrunn2017aera",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      },
+      {
+        "family": "Marrs",
+        "given": "S."
+      },
+      {
+        "family": "Jackson",
+        "given": "L."
+      },
+      {
+        "family": "Broda",
+        "given": "M."
+      },
+      {
+        "family": "Ekholm",
+        "given": "E."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017
+        ]
+      ]
+    },
+    "title": "Student perceptions of teacher and peer enthusiasm for writing, writing attitudes, and writing self-regulation: A mixed methods study",
+    "genre": "Paper presentation",
+    "event-title": "Annual Meeting of the American Educational Research Association",
+    "event-place": "San Antonio, TX"
+  },
+  {
+    "id": "p-zumbrunn2018earli",
+    "type": "speech",
+    "author": [
+      {
+        "family": "Zumbrunn",
+        "given": "S."
+      },
+      {
+        "family": "Marrs",
+        "given": "S."
+      },
+      {
+        "family": "Malmberg",
+        "given": "L."
+      },
+      {
+        "family": "Ekholm",
+        "given": "E."
+      },
+      {
+        "family": "Broda",
+        "given": "M."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2018
+        ]
+      ]
+    },
+    "title": "Individual differences and the development of multiple dimensions of writing self-efficacy",
+    "genre": "Paper presentation",
+    "event-title": "International Conference of the EARLI Special Interest Group on Writing",
+    "event-place": "Antwerp, Belgium"
+  }
+]

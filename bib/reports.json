@@ -1,0 +1,49 @@
+[
+  {
+    "id": "siegelhawley2019merc",
+    "type": "report",
+    "author": [
+      {
+        "family": "Siegel-Hawley",
+        "given": "G."
+      },
+      {
+        "family": "Tefera",
+        "given": "A. A."
+      },
+      {
+        "family": "Naff",
+        "given": "D."
+      },
+      {
+        "family": "Lester",
+        "given": "Ashlee M."
+      },
+      {
+        "family": "Levy",
+        "given": "R."
+      },
+      {
+        "family": "Palencia",
+        "given": "V."
+      },
+      {
+        "family": "Parry",
+        "given": "M."
+      },
+      {
+        "family": "DeBusk-Lane",
+        "given": "M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019
+        ]
+      ]
+    },
+    "title": "Understanding racial inequities in school discipline across the Richmond region",
+    "publisher": "Metropolitan Educational Research Consortium"
+  }
+]
